@@ -1,0 +1,46 @@
+pending_setup = true
+
+[project]
+name = "PGX Testing Reports Warehouse"
+task_id_prefix = "RPT"
+task_id_format = "0001"
+
+[tools]
+[tools.turbine]
+enabled = true
+
+[sync.profiles.jira-main]
+kind = "jira"
+url = "https://jira.endava.com"
+project = "CTGPG001"
+epic_key = "CTGPG001-4311"
+on-error = "continue"
+max-retries = 3
+retry-delay = "30s"
+token-type = "PAT"
+default_labels = ["Dava.Flow"]
+ticket_path = "work"
+
+[sync.profiles.jira-main.custom_fields]
+epic_link = "customfield_11502"
+ 
+[sync.profiles.jira-main.credentials]
+email = "ENDAVA_JIRA_EMAIL"
+key = "ENDAVA_JIRA_PAT"
+ 
+[sync.profiles.jira-main.static_mappings]
+labels = "Dava.Flow"
+customfield_23300 = "25801"
+
+# Miro sync profile deferred — pending credential availability.
+# Re-invoke "Setup Miro" / flow.proc.config-miro to configure.
+# [sync.profiles.miro-main]
+# kind = "miro"
+# url = "https://api.miro.com"
+# board = "uXjVH3JdNB8="
+# key = "miro-main.token"
+# on-error = "stop"
+# max-retries = 1
+#
+# [env]
+# MIRO_MAIN_TOKEN = "miro-main.token"

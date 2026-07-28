@@ -1,0 +1,18 @@
+[skill]
+name = "Configure JIRA Sync"
+slug = "flow.proc.config-jira"
+version = "0.1.1"
+description = "Guides the user through setting up a JIRA sync profile in .flow/config.toml. Walk-through style — never asks the user to share credentials with the LLM. Credential registration is via dft CLI command only. STUB: expand before first production use."
+license = "Proprietary. See LICENSE.md"
+phase = "flow"
+kind = "process"
+
+[skill.roles]
+targets = ["developer", "lead"]
+
+[skill.dependencies]
+requires = []
+
+[skill.certifications]
+tested = []
+
