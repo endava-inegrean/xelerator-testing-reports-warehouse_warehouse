@@ -1,5 +1,3 @@
-pending_setup = true
-
 [project]
 name = "PGX Testing Reports Warehouse"
 task_id_prefix = "RPT"
